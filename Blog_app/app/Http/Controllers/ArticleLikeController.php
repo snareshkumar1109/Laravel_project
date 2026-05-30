@@ -6,6 +6,7 @@ use App\Models\ArticleLike;
 use Illuminate\Support\Facades\Auth;
 use App\Models\Article;
 
+
 class ArticleLikeController extends Controller
 {
     //
